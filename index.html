@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шермаматов Кыяз | Портфолио</title>
+  <meta name="description" content="Шермаматов Кыяз: информатика студенти, оюн жана веб иштеп чыгуу, автоматташтыруу.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="glow" id="glow" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#top" class="nav__logo">кыяз<span>_</span></a>
+    <div class="nav__links"><a href="#about">мен</a><a href="#projects">иштер</a><a href="#contact">байланыш</a></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero__body">
+      <p class="label">&gt; hello, world</p>
+      <h1 class="name" aria-label="Шермаматов Кыяз">
+        <span class="ln" data-t="Шермаматов"></span>
+        <span class="ln" data-t="Кыяз."></span>
+      </h1>
+      <p class="role"><span id="typing"></span><span class="caret"></span></p>
+      <div class="cta">
+        <a href="#projects" class="btn">Иштеримди көр</a>
+        <a href="#contact" class="btn btn--g">Байланышуу</a>
+      </div>
+    </div>
+    <p class="hud" id="hud" aria-hidden="true">x: 000 &nbsp; y: 000</p>
+    <a href="#about" class="scroll" aria-label="Ылдый жылуу"><i></i></a>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Оюн иштеп чыгуу</span><span>Автоматташтыруу</span><span>Git</span>
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Оюн иштеп чыгуу</span><span>Автоматташтыруу</span><span>Git</span>
+    </div>
+  </div>
+
+  <section class="sec about" id="about">
+    <div class="about__txt rv">
+      <h2 class="h">Мен оюн жасайм жана кайра-кайра аткарылган иштерди компьютерге тапшырам.</h2>
+      <p>Б. Сыдыков атындагы Кыргыз-Өзбек эл аралык университетинде информатика жана эсептөө техникасы багытында 3-курста окуйм. Азыр аман калуу оюнун жана веб-сайттарды жасап жатам.</p>
+      <div class="stats">
+        <div><b data-n="3">0</b><span>курс</span></div>
+        <div><b data-n="3">0</b><span>долбоор</span></div>
+        <div><b data-n="1">0</b><span>оюн жасалууда</span></div>
+      </div>
+    </div>
+    <div class="frame rv">
+      <i class="c c1"></i><i class="c c2"></i><i class="c c3"></i><i class="c c4"></i>
+      <div class="frame__in">
+        <span class="initials">КШ</span>
+        <!-- Сүрөтүңдү images/portrait.jpg деп сакта -->
+        <img src="images/portrait.jpg" alt="Шермаматов Кыяз" onerror="this.remove()">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="projects">
+    <h2 class="title rv">Иштер<span>.</span></h2>
+    <div class="list">
+      <article class="row rv">
+        <div class="row__main"><h3>Аман калуу оюну</h3><span class="st live">жасалууда</span></div>
+        <p>Оюнчу чектелген ресурстар менен жашап калууга аракет кылат. Негизги механикалар иштеп жатат, калганы кадам-кадам кошулууда.</p>
+        <div class="tags"><span>оюн</span><span>геймплей</span></div>
+      </article>
+      <article class="row rv">
+        <div class="row__main"><h3>Кафедранын иштерин автоматташтыруу</h3><span class="st">курстук иш</span></div>
+        <p>Кол менен аткарылган процесстерди автоматташтырган система. Максат: убакытты үнөмдөө жана каталарды азайтуу.</p>
+        <div class="tags"><span>автоматташтыруу</span><span>кафедра</span></div>
+      </article>
+      <article class="row rv">
+        <div class="row__main"><h3>Портфолио сайты</h3><a class="st st--link" href="https://informatika-janylai.netlify.app/" target="_blank" rel="noopener">https://informatika-janylai.netlify.app/ ↗</a></div>
+        <p>Нөлдөн өзүм жасаган сайт: анимация, канвас графика жана адаптивдүү дизайн. Китепканасыз, таза HTML, CSS жана JavaScript.</p>
+        <div class="tags"><span>html</span><span>css</span><span>javascript</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2 class="title rv">Байланыштар<span>.</span></h2>
+    <p class="sub rv">Басканда ачылат, оң жактагы баскыч көчүрөт.</p>
+    <!-- ӨЗҮҢДҮН МААЛЫМАТЫҢДЫ ЖАЗ: href жана көрүнүүчү текст экөөндө тең -->
+    <div class="contacts">
+      <div class="ct rv"><a href="https://instagram.com/shermamat0v_k" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+        <small>Instagram</small><b>@shermamat0v_k</b></a></div>
+      <div class="ct rv"><a href="mailto:sermamatovkyaz3@gmail.com">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <small>Email</small><b>sermamatovkyaz3@gmail.com</b></a><button class="copy" data-copy="sermamatovkyaz3@gmail.com" aria-label="Email көчүрүү">көчүр</button></div>
+      <div class="ct rv"><a href="https://t.me/kyiaz111" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4Z"/></svg>
+  <small>Telegram</small><b>@kyiaz111</b></a></div>
+      <div class="ct rv"><a href="https://github.com/sermamatovkyaz3" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        <small>GitHub</small><b>github.com/sermamatovkyaz3</b></a></div>
+    </div>
+    <p class="foot">© 2026 Шермаматов Кыяз</p>
+  </section>
+
+  <div class="toast" id="toast" role="status">Көчүрүлдү ✓</div>
+  <script src="js/main.js"></script>
+</body>
+</html>
